@@ -1,0 +1,8 @@
+{
+  "appId": "com.ucup.keuanganku",
+  "appName": "Keuanganku",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
